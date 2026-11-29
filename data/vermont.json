@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-11-28T20:36:17+00:00",
+  "generated": "2026-11-29T01:57:19+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -27,7 +27,7 @@
   ],
   "showDriveTime": true,
   "counts": {
-   "riffs": 95,
+   "riffs": 96,
    "reels": 0,
    "ridgelines": 51
   },
@@ -3104,6 +3104,27 @@
    "driveMin": 25,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Weekly+Bird+Walk&dates=20270327T120000Z%2F20270327T133000Z&location=Rock+Point+Center%2C+20+Rock+Point+Rd%2C+Burlington%2C+VT"
+  },
+  {
+   "id": "5b5fd3482caf",
+   "title": "Blue Sundays (Vineyard Jazz Collective)",
+   "category": "riffs",
+   "city": "Shelburne",
+   "venue": "Shelburne Vineyard",
+   "address": "Shelburne Vineyard, 6308 Shelburne Rd, Shelburne, VT 05482",
+   "start": "2027-03-28T17:00:00-04:00",
+   "end": "2027-03-28T19:00:00-04:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Jazz (house band Vineyard Jazz Collective, rotating guest musicians) — taste priority 5",
+   "price": "not listed",
+   "url": "",
+   "source": "shelburnevineyard.com/events-list",
+   "star": false,
+   "notes": "Genre: Jazz (house band Vineyard Jazz Collective, rotating guest musicians) — taste priority 5\nPrice: not listed\n~20 min from the Burlington area (core)\nWeekly recurring series, confirmed running every Sunday 5-7 PM from Nov 22, 2026 through Jan 24, 2028 (previously assumed not to relaunch until Dec 13 — corrected this run after direct reconfirmation on shelburnevineyard.com)\nSource: shelburnevineyard.com/events-list",
+   "driveMin": 20,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Blue+Sundays+%28Vineyard+Jazz+Collective%29&dates=20270328T210000Z%2F20270328T230000Z&location=Shelburne+Vineyard%2C+6308+Shelburne+Rd%2C+Shelburne%2C+VT+05482"
   }
  ]
 }
