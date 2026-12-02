@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-12-02T11:20:57+00:00",
+  "generated": "2026-12-02T16:42:36+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -27,9 +27,9 @@
   ],
   "showDriveTime": true,
   "counts": {
-   "riffs": 76,
+   "riffs": 78,
    "reels": 17,
-   "ridgelines": 46
+   "ridgelines": 48
   },
   "notes": [
    "Movie showtimes cover the Majestic 10's Tuesday discount night and are refreshed every Monday.",
@@ -712,6 +712,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=lespecial&dates=20261205T003000Z%2F20261205T033000Z&location=Higher+Ground%2C+1214+Williston+Rd%2C+South+Burlington%2C+VT+05403"
   },
   {
+   "id": "28fd9d9c510f",
+   "title": "The Power of Tower: A Tower of Power Tribute",
+   "category": "riffs",
+   "city": "Burlington",
+   "venue": "Foam Brewers",
+   "address": "Foam Brewers, 112 Lake St, Burlington, VT 05401",
+   "start": "2026-12-04T20:00:00-05:00",
+   "end": "2026-12-04T23:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Funk/soul tribute (Tower of Power) — category-5 funk-jam match",
+   "price": "Free",
+   "url": "",
+   "source": "foambrewers.com/events",
+   "star": false,
+   "notes": "Genre: Funk/soul tribute (Tower of Power) — category-5 funk-jam match\nPrice: Free\n~25 min from the Burlington area (core)\nSource: foambrewers.com/events",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Power+of+Tower%3A+A+Tower+of+Power+Tribute&dates=20261205T010000Z%2F20261205T040000Z&location=Foam+Brewers%2C+112+Lake+St%2C+Burlington%2C+VT+05401"
+  },
+  {
    "id": "f5f798111bd2",
    "title": "Vermont Holiday Market",
    "category": "ridgelines",
@@ -752,6 +773,27 @@
    "driveMin": 25,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Weekly+Bird+Walk&dates=20261205T130000Z%2F20261205T143000Z&location=Rock+Point+Center%2C+20+Rock+Point+Rd%2C+Burlington%2C+VT"
+  },
+  {
+   "id": "d1183c49005b",
+   "title": "Shelburne Lights Winter Festival",
+   "category": "ridgelines",
+   "city": "Shelburne",
+   "venue": "Shelburne Parade Grounds",
+   "address": "Shelburne Parade Grounds, 5420 Shelburne Rd, Shelburne, VT 05482",
+   "start": "2026-12-05T17:00:00-05:00",
+   "end": "2026-12-05T20:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Holiday/community lights festival — Saturday evenings through Dec 19",
+   "price": "Free",
+   "url": "",
+   "source": "vermontpublic.org events calendar / shelburnevt.org",
+   "star": false,
+   "notes": "Category: Holiday/community lights festival — Saturday evenings through Dec 19\nPrice: Free\n~20-25 min from the Burlington area (core)\nSource: vermontpublic.org events calendar / shelburnevt.org",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shelburne+Lights+Winter+Festival&dates=20261205T220000Z%2F20261206T010000Z&location=Shelburne+Parade+Grounds%2C+5420+Shelburne+Rd%2C+Shelburne%2C+VT+05482"
   },
   {
    "id": "70a589a88092",
@@ -899,6 +941,27 @@
    "driveMin": 20,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dead+Men+Strumming&dates=20261206T180000Z%2F20261206T200000Z&location=Shelburne+Vineyard%2C+6308+Shelburne+Rd%2C+Shelburne%2C+VT+05482"
+  },
+  {
+   "id": "d24f3627c575",
+   "title": "Madigan Linnane",
+   "category": "riffs",
+   "city": "Burlington",
+   "venue": "Foam Brewers",
+   "address": "Foam Brewers, 112 Lake St, Burlington, VT 05401",
+   "start": "2026-12-06T13:00:00-05:00",
+   "end": "2026-12-06T16:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Solo acoustic/singer-songwriter (category-3 match) — previously played Lawson's Finest \"Summer Sundays\" series",
+   "price": "Free",
+   "url": "",
+   "source": "foambrewers.com/events",
+   "star": false,
+   "notes": "Genre: Solo acoustic/singer-songwriter (category-3 match) — previously played Lawson's Finest \"Summer Sundays\" series\nPrice: Free\n~25 min from the Burlington area (core)\n⚠ END TIME ESTIMATED — only a 1:00 PM start listed\nSource: foambrewers.com/events",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Madigan+Linnane&dates=20261206T180000Z%2F20261206T210000Z&location=Foam+Brewers%2C+112+Lake+St%2C+Burlington%2C+VT+05401"
   },
   {
    "id": "93ed3663bfce",
@@ -2957,6 +3020,27 @@
    "driveMin": 40,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dobbs%27+Dead&dates=20270331T220000Z%2F20270401T010000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
+  },
+  {
+   "id": "7b58c1bc93c8",
+   "title": "BTV Clean Up Crew",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Church Street Marketplace",
+   "address": "Church Street Marketplace (top of Church St), Burlington, VT 05401",
+   "start": "2027-04-01T07:30:00-04:00",
+   "end": "2027-04-01T08:30:00-04:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver",
+   "price": "Free",
+   "url": "",
+   "source": "Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "star": false,
+   "notes": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver\nPrice: Free\n~25-30 min from the Burlington area\nWeekly Thursday 7:30 AM, standing recurring hold\nSource: Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "driveMin": 30,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTV+Clean+Up+Crew&dates=20270401T113000Z%2F20270401T123000Z&location=Church+Street+Marketplace+%28top+of+Church+St%29%2C+Burlington%2C+VT+05401"
   }
  ]
 }
