@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-12-04T10:36:03+00:00",
+  "generated": "2026-12-04T21:13:12+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -29,7 +29,7 @@
   "counts": {
    "riffs": 74,
    "reels": 0,
-   "ridgelines": 46
+   "ridgelines": 47
   },
   "notes": [
    "Movie showtimes cover the Majestic 10's Tuesday discount night and are refreshed every Monday.",
@@ -2558,6 +2558,27 @@
    "driveMin": 30,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTV+Clean+Up+Crew&dates=20270401T113000Z%2F20270401T123000Z&location=Church+Street+Marketplace+%28top+of+Church+St%29%2C+Burlington%2C+VT+05401"
+  },
+  {
+   "id": "0b85cd1d0524",
+   "title": "Weekly Bird Walk",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Rock Point Center",
+   "address": "Rock Point Center, 20 Rock Point Rd, Burlington, VT",
+   "start": "2027-04-03T08:00:00-04:00",
+   "end": "2027-04-03T09:30:00-04:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Nature/wildlife program (recurring weekly Saturday walk)",
+   "price": "Free, preregister",
+   "url": "",
+   "source": "Burlington Brief (Fri 10/23 issue)",
+   "star": false,
+   "notes": "Category: Nature/wildlife program (recurring weekly Saturday walk)\nPrice: Free, preregister\n~25 min from the Burlington area\n⚠ end time estimated (~90 min) — not listed; single-sourced\nSource: Burlington Brief (Fri 10/23 issue)",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Weekly+Bird+Walk&dates=20270403T120000Z%2F20270403T133000Z&location=Rock+Point+Center%2C+20+Rock+Point+Rd%2C+Burlington%2C+VT"
   }
  ]
 }
