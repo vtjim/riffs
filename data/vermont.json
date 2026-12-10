@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-12-09T05:32:19+00:00",
+  "generated": "2026-12-10T03:43:08+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -27,9 +27,9 @@
   ],
   "showDriveTime": true,
   "counts": {
-   "riffs": 79,
+   "riffs": 80,
    "reels": 12,
-   "ridgelines": 43
+   "ridgelines": 44
   },
   "notes": [
    "Movie showtimes cover the Majestic 10's Tuesday discount night and are refreshed every Monday.",
@@ -418,25 +418,25 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=I+Play+Rocky&dates=20261209T020500Z%2F20261209T041300Z&location=Majestic+10%2C+190+Boxwood+St%2C+Williston%2C+VT+05495"
   },
   {
-   "id": "47211da8f929",
-   "title": "Dobbs' Dead",
+   "id": "6eff0fca2784",
+   "title": "Lara Cwass Band",
    "category": "riffs",
    "city": "Waterbury Center",
-   "venue": "ZenBarn (Wednesday Night Dead, weekly)",
+   "venue": "ZenBarn",
    "address": "ZenBarn, 179 Guptil Rd, Waterbury Center, VT 05677",
    "start": "2026-12-09T18:00:00-05:00",
    "end": "2026-12-09T21:00:00-05:00",
    "allDay": false,
    "timeConfirmed": true,
-   "genre": "Grateful Dead tribute (jam/roots)",
-   "price": "not stated",
+   "genre": "Jazz fusion/blues/rock/soul/funk with jam-scene ties (category-5 match) — Burlington guitarist Lara Cwass has shared stages with jam-scene figures (Oteil Burbridge, Eric Krasno, Luther Dickinson) and recently played Higher Ground with Cotter Ellis of Goose",
+   "price": "not listed",
    "url": "",
-   "source": "ZenBarn calendar (zenbarnvt.com)",
+   "source": "zenbarnvt.com/calendar",
    "star": false,
-   "notes": "Genre: Grateful Dead tribute (jam/roots)\nPrice: not stated\n~35-40 min from the Burlington area\nWeekly \"Wednesday Night Dead\" residency, doors 6 / show 7 PM\nSource: ZenBarn calendar (zenbarnvt.com)",
+   "notes": "Genre: Jazz fusion/blues/rock/soul/funk with jam-scene ties (category-5 match) — Burlington guitarist Lara Cwass has shared stages with jam-scene figures (Oteil Burbridge, Eric Krasno, Luther Dickinson) and recently played Higher Ground with Cotter Ellis of Goose\nPrice: not listed\n~35-40 min from the Burlington area\nCorrection: replaces an erroneous \"Dobbs' Dead (Wednesday Night Dead)\" recurring hold for this date — ZenBarn's own calendar shows Lara Cwass Band playing Dec 9, with Dobbs' Dead next appearing Dec 23 (not weekly as the recurring hold assumed). The recurring series itself still needs fixing at the next Monday reconcile.\nSource: zenbarnvt.com/calendar",
    "driveMin": 40,
    "bookAhead": false,
-   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dobbs%27+Dead&dates=20261209T230000Z%2F20261210T020000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lara+Cwass+Band&dates=20261209T230000Z%2F20261210T020000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
   },
   {
    "id": "a6cf44786192",
@@ -679,13 +679,13 @@
    "start": "2026-12-11T20:00:00-05:00",
    "end": "2026-12-11T23:00:00-05:00",
    "allDay": false,
-   "timeConfirmed": false,
+   "timeConfirmed": true,
    "genre": "Soul/blues (category-6 match)",
    "price": "not listed",
    "url": "",
-   "source": "WebSearch",
+   "source": "stowecider.com/fulleventslist",
    "star": false,
-   "notes": "Genre: Soul/blues (category-6 match)\nPrice: not listed\n~45 min from the Burlington area\n⚠ TIME NOT CONFIRMED — 8:00 PM assumed; only the date was listed in the source.\nSource: WebSearch",
+   "notes": "Genre: Soul/blues (category-6 match)\nPrice: not listed\nDoors 7 PM / Show 8 PM — confirmed via stowecider.com/fulleventslist\n~45 min from the Burlington area\nSource: stowecider.com/fulleventslist",
    "driveMin": 45,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Josh+Panda&dates=20261212T010000Z%2F20261212T040000Z&location=Stowe+Cider%2C+17+Town+Farm+Ln%2C+Stowe%2C+VT+05672"
@@ -794,6 +794,27 @@
    "driveMin": 30,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Chris+Smither&dates=20261213T000000Z%2F20261213T030000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
+  },
+  {
+   "id": "9a60854a77a9",
+   "title": "Harvest & Rust: A Neil Young Experience",
+   "category": "riffs",
+   "city": "Stowe",
+   "venue": "Stowe Cider (Shakedown Lounge)",
+   "address": "Stowe Cider, 17 Town Farm Ln, Stowe, VT 05672",
+   "start": "2026-12-12T19:00:00-05:00",
+   "end": "2026-12-12T22:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Neil Young tribute — Americana/folk-rock (category-4 match)",
+   "price": "not listed",
+   "url": "",
+   "source": "stowecider.com/fulleventslist",
+   "star": false,
+   "notes": "Genre: Neil Young tribute — Americana/folk-rock (category-4 match)\nPrice: not listed\nDoors 7 PM / Show 8 PM\n~45 min from the Burlington area\nSource: stowecider.com/fulleventslist",
+   "driveMin": 45,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Harvest+%26+Rust%3A+A+Neil+Young+Experience&dates=20261213T000000Z%2F20261213T030000Z&location=Stowe+Cider%2C+17+Town+Farm+Ln%2C+Stowe%2C+VT+05672"
   },
   {
    "id": "04018a04cc73",
@@ -2852,6 +2873,27 @@
    "driveMin": 40,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dobbs%27+Dead&dates=20270407T220000Z%2F20270408T010000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
+  },
+  {
+   "id": "d6f238ca0e2b",
+   "title": "BTV Clean Up Crew",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Church Street Marketplace",
+   "address": "Church Street Marketplace (top of Church St), Burlington, VT 05401",
+   "start": "2027-04-08T07:30:00-04:00",
+   "end": "2027-04-08T08:30:00-04:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver",
+   "price": "Free",
+   "url": "",
+   "source": "Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "star": false,
+   "notes": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver\nPrice: Free\n~25-30 min from the Burlington area\nWeekly Thursday 7:30 AM, standing recurring hold\nSource: Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "driveMin": 30,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTV+Clean+Up+Crew&dates=20270408T113000Z%2F20270408T123000Z&location=Church+Street+Marketplace+%28top+of+Church+St%29%2C+Burlington%2C+VT+05401"
   }
  ]
 }
