@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-12-13T09:03:29+00:00",
+  "generated": "2026-12-14T03:59:44+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -29,7 +29,7 @@
   "counts": {
    "riffs": 70,
    "reels": 0,
-   "ridgelines": 45
+   "ridgelines": 49
   },
   "notes": [
    "Movie showtimes cover the Majestic 10's Tuesday discount night and are refreshed every Monday.",
@@ -313,6 +313,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lily+Seabird+w%2F+Eliza+Niemi&dates=20261213T003000Z%2F20261213T033000Z&location=Foam+Brewers%2C+112+Lake+St%2C+Burlington%2C+VT+05401"
   },
   {
+   "id": "1abbe6d5daee",
+   "title": "ANEW Place Celebration of Trees (last day)",
+   "category": "ridgelines",
+   "city": "South Burlington",
+   "venue": "University Mall",
+   "address": "University Mall, 155 Dorset St, South Burlington, VT 05403",
+   "start": "2026-12-13T10:00:00-05:00",
+   "end": "2026-12-13T19:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Holiday fundraiser — decorated trees on display, raffle benefits ANEW Place (housing nonprofit); today is the last day (ran since Black Friday)",
+   "price": "Free to view; raffle tickets extra (price not listed)",
+   "url": "",
+   "source": "Vermont Public events calendar",
+   "star": false,
+   "notes": "Category: Holiday fundraiser — decorated trees on display, raffle benefits ANEW Place (housing nonprofit); today is the last day (ran since Black Friday)\nPrice: Free to view; raffle tickets extra (price not listed)\n~25 min from the Burlington area\nSource: Vermont Public events calendar",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ANEW+Place+Celebration+of+Trees+%28last+day%29&dates=20261213T150000Z%2F20261214T000000Z&location=University+Mall%2C+155+Dorset+St%2C+South+Burlington%2C+VT+05403"
+  },
+  {
    "id": "1da650ff4c13",
    "title": "Kids Train & Santa Visits",
    "category": "ridgelines",
@@ -332,6 +353,27 @@
    "driveMin": 30,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kids+Train+%26+Santa+Visits&dates=20261213T150000Z%2F20261213T190000Z&location=Church+Street+Marketplace%2C+Burlington%2C+VT+05401"
+  },
+  {
+   "id": "bf531b5075a4",
+   "title": "Philo Ridge Farm Winter Holiday Market",
+   "category": "ridgelines",
+   "city": "Charlotte",
+   "venue": "Charlotte, VT",
+   "address": "Philo Ridge Farm, 2766 Mt. Philo Rd, Charlotte, VT 05445",
+   "start": "2026-12-13T10:00:00-05:00",
+   "end": "2026-12-13T15:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Holiday market — local makers, family activities, at the farm's Brick House and Farm Commons Barn (4th annual)",
+   "price": "Free",
+   "url": "",
+   "source": "Vermont Public events calendar, Seven Days",
+   "star": false,
+   "notes": "Category: Holiday market — local makers, family activities, at the farm's Brick House and Farm Commons Barn (4th annual)\nPrice: Free\n~10 min from the Burlington area\nSource: Vermont Public events calendar, Seven Days",
+   "driveMin": 10,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Philo+Ridge+Farm+Winter+Holiday+Market&dates=20261213T150000Z%2F20261213T200000Z&location=Philo+Ridge+Farm%2C+2766+Mt.+Philo+Rd%2C+Charlotte%2C+VT+05445"
   },
   {
    "id": "96394fa1b907",
@@ -397,6 +439,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Winter+Gifts+%26+Craft+Making&dates=20261213T150000Z%2F20261213T190000Z&location=Shelburne+Farms%2C+1611+Harbor+Rd%2C+Shelburne%2C+VT+05482"
   },
   {
+   "id": "f7bf08c36e43",
+   "title": "Freezy Cheeks 5K: First Frost",
+   "category": "ridgelines",
+   "city": "",
+   "venue": "Stowe, VT",
+   "address": "Stowe, VT 05672",
+   "start": "2026-12-13T11:00:00-05:00",
+   "end": "2026-12-13T12:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": false,
+   "genre": "Category: Race — first of a 4-part winter 5K series (\"Freezy Cheeks\")",
+   "price": "$30 single race (or $120/$127.50-w-medal for the full 4-race series)",
+   "url": "",
+   "source": "RunSignUp, Vermont Public events calendar",
+   "star": false,
+   "notes": "Category: Race — first of a 4-part winter 5K series (\"Freezy Cheeks\")\nPrice: $30 single race (or $120/$127.50-w-medal for the full 4-race series)\n~45 min from the Burlington area\n⚠ Exact start venue/address not confirmed — RunSignUp lists only \"Stowe, VT 05672\"\nSource: RunSignUp, Vermont Public events calendar",
+   "driveMin": 45,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Freezy+Cheeks+5K%3A+First+Frost&dates=20261213T160000Z%2F20261213T170000Z&location=Stowe%2C+VT+05672"
+  },
+  {
    "id": "f810f9e871f7",
    "title": "Ian Steinberg",
    "category": "riffs",
@@ -458,6 +521,27 @@
    "driveMin": 45,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Liz+Hogg+%28Sunday+Sessions%29&dates=20261213T200000Z%2F20261213T220000Z&location=Lawson%27s+Finest+Liquids%2C+155+Carroll+Rd%2C+Waitsfield%2C+VT+05673"
+  },
+  {
+   "id": "2a0fd863ad8b",
+   "title": "Build It Big: Second Story",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Fletcher Free Library",
+   "address": "Fletcher Free Library, 235 College St, Burlington, VT 05401",
+   "start": "2026-12-13T15:30:00-05:00",
+   "end": "2026-12-13T17:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Library kids' building program, ages 7-12 (RSVP requested, drop-ins welcome)",
+   "price": "Free",
+   "url": "",
+   "source": "Vermont Public events calendar",
+   "star": false,
+   "notes": "Category: Library kids' building program, ages 7-12 (RSVP requested, drop-ins welcome)\nPrice: Free\n~25 min from the Burlington area\nSource: Vermont Public events calendar",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Build+It+Big%3A+Second+Story&dates=20261213T203000Z%2F20261213T220000Z&location=Fletcher+Free+Library%2C+235+College+St%2C+Burlington%2C+VT+05401"
   },
   {
    "id": "91f551440158",
