@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-12-16T09:28:25+00:00",
+  "generated": "2026-12-16T21:24:39+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -27,9 +27,9 @@
   ],
   "showDriveTime": true,
   "counts": {
-   "riffs": 75,
+   "riffs": 79,
    "reels": 14,
-   "ridgelines": 46
+   "ridgelines": 50
   },
   "notes": [
    "Movie showtimes cover the Majestic 10's Tuesday discount night and are refreshed every Monday.",
@@ -418,6 +418,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Josephine&dates=20261216T022500Z%2F20261216T041900Z&location=Majestic+10%2C+190+Boxwood+St%2C+Williston%2C+VT+05495"
   },
   {
+   "id": "442aa18bb111",
+   "title": "Dale & Darcy",
+   "category": "riffs",
+   "city": "Stowe",
+   "venue": "The Alchemist",
+   "address": "The Alchemist, 100 Cottage Club Road, Stowe, VT 05672",
+   "start": "2026-12-16T16:00:00-05:00",
+   "end": "2026-12-16T19:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Americana/Celtic/Bluegrass/Roots trio (twin fiddles, tenor banjo, mandolin, penny whistle, guitar)",
+   "price": "Free",
+   "url": "",
+   "source": "alchemistbeer.com/events",
+   "star": false,
+   "notes": "Genre: Americana/Celtic/Bluegrass/Roots trio (twin fiddles, tenor banjo, mandolin, penny whistle, guitar)\nPrice: Free\n~35 min from the Burlington area\nSource: alchemistbeer.com/events",
+   "driveMin": 35,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dale+%26+Darcy&dates=20261216T210000Z%2F20261217T000000Z&location=The+Alchemist%2C+100+Cottage+Club+Road%2C+Stowe%2C+VT+05672"
+  },
+  {
    "id": "24ce1fba0a7a",
    "title": "Bluegrass Nights (feat. Good Gravy / Joe Agnello)",
    "category": "riffs",
@@ -691,6 +712,48 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Katelyn+Tarver+w%2F+Theo+Kandel&dates=20261218T010000Z%2F20261218T040000Z&location=Higher+Ground+Ballroom%2C+1214+Williston+Rd%2C+South+Burlington%2C+VT"
   },
   {
+   "id": "224a858ed051",
+   "title": "Winter Solstice & Craft: Burlington Maker Market",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Church Street Marketplace",
+   "address": "Church Street Marketplace, 149 Church St, Burlington, VT 05401",
+   "start": "2026-12-18T10:00:00-05:00",
+   "end": "2026-12-20T18:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": false,
+   "genre": "Category: Craft/maker market, Dec 18-20",
+   "price": "Free to browse",
+   "url": "",
+   "source": "thecraftmap.com",
+   "star": false,
+   "notes": "Category: Craft/maker market, Dec 18-20\nPrice: Free to browse\n~30 min from the Burlington area\n⚠ exact daily hours not confirmed\nSource: thecraftmap.com",
+   "driveMin": 30,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Winter+Solstice+%26+Craft%3A+Burlington+Maker+Market&dates=20261218T150000Z%2F20261220T230000Z&location=Church+Street+Marketplace%2C+149+Church+St%2C+Burlington%2C+VT+05401"
+  },
+  {
+   "id": "6755f5eb7812",
+   "title": "North Beach Dub Allstars",
+   "category": "riffs",
+   "city": "Stowe",
+   "venue": "The Alchemist",
+   "address": "The Alchemist, 100 Cottage Club Road, Stowe, VT 05672",
+   "start": "2026-12-18T16:00:00-05:00",
+   "end": "2026-12-18T19:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Reggae-rock jam, Sublime tribute with jam-heavy improvisation",
+   "price": "Free",
+   "url": "",
+   "source": "alchemistbeer.com/events",
+   "star": false,
+   "notes": "Genre: Reggae-rock jam, Sublime tribute with jam-heavy improvisation\nPrice: Free\n~35 min from the Burlington area\nSource: alchemistbeer.com/events",
+   "driveMin": 35,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=North+Beach+Dub+Allstars&dates=20261218T210000Z%2F20261219T000000Z&location=The+Alchemist%2C+100+Cottage+Club+Road%2C+Stowe%2C+VT+05672"
+  },
+  {
    "id": "550b041dc471",
    "title": "Dead Men Strumming",
    "category": "riffs",
@@ -710,6 +773,27 @@
    "driveMin": 75,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dead+Men+Strumming&dates=20261218T220000Z%2F20261219T010000Z&location=River+Roost+Brewery%2C+230+South+Main+St%2C+White+River+Junction%2C+VT+05001"
+  },
+  {
+   "id": "b43604efb9ca",
+   "title": "Winter Solstice Party ft. The Lost Faculty & YYZeppelin",
+   "category": "riffs",
+   "city": "Stowe",
+   "venue": "Stowe Cider",
+   "address": "Stowe Cider, 17 Town Farm Lane, Stowe, VT 05672",
+   "start": "2026-12-18T17:00:00-05:00",
+   "end": "2026-12-18T22:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Americana/bluegrass harmony band (The Lost Faculty, 6:30-8pm) + Led Zeppelin/Rush tribute (YYZeppelin, 8-9:30pm)",
+   "price": "$10 entry (benefits Green Mountain Adaptive Sports), plus raffle",
+   "url": "",
+   "source": "stowecider.com/fulleventslist",
+   "star": false,
+   "notes": "Genre: Americana/bluegrass harmony band (The Lost Faculty, 6:30-8pm) + Led Zeppelin/Rush tribute (YYZeppelin, 8-9:30pm)\nPrice: $10 entry (benefits Green Mountain Adaptive Sports), plus raffle\n~35 min from the Burlington area\nSource: stowecider.com/fulleventslist",
+   "driveMin": 35,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Winter+Solstice+Party+ft.+The+Lost+Faculty+%26+YYZeppelin&dates=20261218T220000Z%2F20261219T030000Z&location=Stowe+Cider%2C+17+Town+Farm+Lane%2C+Stowe%2C+VT+05672"
   },
   {
    "id": "379cf73fdbff",
@@ -796,6 +880,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Burlington+Winter+Farmers+Market+%28season+finale%29&dates=20261219T150000Z%2F20261219T180000Z&location=Burlington+Beer+Company%2C+180+Flynn+Ave%2C+Burlington%2C+VT"
   },
   {
+   "id": "78b20522dfaf",
+   "title": "Shelburne Winter Holiday Market",
+   "category": "ridgelines",
+   "city": "Shelburne",
+   "venue": "Shelburne Vineyard",
+   "address": "Shelburne Vineyard, 6308 Shelburne Road, Shelburne, VT 05482",
+   "start": "2026-12-19T10:00:00-05:00",
+   "end": "2026-12-19T14:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Winter holiday market — local vendors, holiday treats, estate wines/cider/beer",
+   "price": "Free to browse",
+   "url": "",
+   "source": "shelburnevineyard.com/events-list",
+   "star": false,
+   "notes": "Category: Winter holiday market — local vendors, holiday treats, estate wines/cider/beer\nPrice: Free to browse\n~20 min from the Burlington area\nSource: shelburnevineyard.com/events-list",
+   "driveMin": 20,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shelburne+Winter+Holiday+Market&dates=20261219T150000Z%2F20261219T190000Z&location=Shelburne+Vineyard%2C+6308+Shelburne+Road%2C+Shelburne%2C+VT+05482"
+  },
+  {
    "id": "32e884a2c47f",
    "title": "Create a Winter Centerpiece",
    "category": "ridgelines",
@@ -859,6 +964,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shelburne+Lights+Winter+Festival+%282nd+night%29&dates=20261219T220000Z%2F20261220T010000Z&location=Shelburne+Parade+Grounds%2C+Shelburne%2C+VT"
   },
   {
+   "id": "88e210556b25",
+   "title": "Shelburne Lights Winter Festival (final night)",
+   "category": "ridgelines",
+   "city": "Shelburne",
+   "venue": "Shelburne Parade Grounds",
+   "address": "Shelburne Parade Grounds, 5420 Shelburne Rd, Shelburne, VT 05482",
+   "start": "2026-12-19T17:00:00-05:00",
+   "end": "2026-12-19T20:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Winter festival — market huts, campfires/s'mores, food trucks, beer garden; also a family movie at Town Hall same evening",
+   "price": "Free",
+   "url": "",
+   "source": "vermontpublic.org community calendar",
+   "star": false,
+   "notes": "Category: Winter festival — market huts, campfires/s'mores, food trucks, beer garden; also a family movie at Town Hall same evening\nPrice: Free\n~15 min from the Burlington area\nSource: vermontpublic.org community calendar",
+   "driveMin": 15,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Shelburne+Lights+Winter+Festival+%28final+night%29&dates=20261219T220000Z%2F20261220T010000Z&location=Shelburne+Parade+Grounds%2C+5420+Shelburne+Rd%2C+Shelburne%2C+VT+05482"
+  },
+  {
    "id": "d50381cc0a19",
    "title": "Nine Days + Troy Millette & the Fire Below (14th Annual Home for the Holidays Benefit)",
    "category": "riffs",
@@ -878,6 +1004,27 @@
    "driveMin": null,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nine+Days+%2B+Troy+Millette+%26+the+Fire+Below+%2814th+Annual+Home+for+the+Holidays+Benefit%29&dates=20261219T233000Z%2F20261220T030000Z&location=Higher+Ground+Showcase+Lounge%2C+1214+Williston+Rd%2C+South+Burlington%2C+VT"
+  },
+  {
+   "id": "2267eae86894",
+   "title": "Cobalt",
+   "category": "riffs",
+   "city": "Waterbury",
+   "venue": "ZenBarn",
+   "address": "ZenBarn, 179 Guptil Rd, Waterbury, VT 05677",
+   "start": "2026-12-19T19:30:00-05:00",
+   "end": "2026-12-19T22:30:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Folk-rock singer-guitarist (solo/duo act), rock-rooted with folk-rock side project",
+   "price": "Free (non-perishable food donation suggested for local food shelf)",
+   "url": "",
+   "source": "zenbarnvt.com/calendar",
+   "star": false,
+   "notes": "Genre: Folk-rock singer-guitarist (solo/duo act), rock-rooted with folk-rock side project\nPrice: Free (non-perishable food donation suggested for local food shelf)\n~25 min from the Burlington area\nSource: zenbarnvt.com/calendar",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cobalt&dates=20261220T003000Z%2F20261220T033000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury%2C+VT+05677"
   },
   {
    "id": "3200c36f4c5c",
@@ -2873,6 +3020,27 @@
    "driveMin": 40,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dobbs%27+Dead&dates=20270414T220000Z%2F20270415T010000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
+  },
+  {
+   "id": "587e5d60d0ae",
+   "title": "BTV Clean Up Crew",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Church Street Marketplace",
+   "address": "Church Street Marketplace (top of Church St), Burlington, VT 05401",
+   "start": "2027-04-15T07:30:00-04:00",
+   "end": "2027-04-15T08:30:00-04:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver",
+   "price": "Free",
+   "url": "",
+   "source": "Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "star": false,
+   "notes": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver\nPrice: Free\n~25-30 min from the Burlington area\nWeekly Thursday 7:30 AM, standing recurring hold\nSource: Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "driveMin": 30,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTV+Clean+Up+Crew&dates=20270415T113000Z%2F20270415T123000Z&location=Church+Street+Marketplace+%28top+of+Church+St%29%2C+Burlington%2C+VT+05401"
   }
  ]
 }
