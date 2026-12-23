@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-12-23T01:14:12+00:00",
+  "generated": "2026-12-23T19:19:38+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -27,9 +27,9 @@
   ],
   "showDriveTime": true,
   "counts": {
-   "riffs": 70,
+   "riffs": 71,
    "reels": 17,
-   "ridgelines": 35
+   "ridgelines": 36
   },
   "notes": [
    "Movie showtimes cover the Majestic 10's Tuesday discount night and are refreshed every Monday.",
@@ -647,6 +647,27 @@
    "driveMin": 25,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Weekly+Bird+Walk&dates=20261226T130000Z%2F20261226T143000Z&location=Rock+Point+Center%2C+20+Rock+Point+Rd%2C+Burlington%2C+VT"
+  },
+  {
+   "id": "44749f65f2d2",
+   "title": "Ryan Leddick",
+   "category": "riffs",
+   "city": "Stowe",
+   "venue": "Stowe Cider",
+   "address": "17 Town Farm Lane, Stowe, VT 05672",
+   "start": "2026-12-26T16:00:00-05:00",
+   "end": "2026-12-26T19:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Folk / folk-rock singer-songwriter (Cider Saturday Music Series)",
+   "price": "Free",
+   "url": "",
+   "source": "stowecider.com/fulleventslist",
+   "star": false,
+   "notes": "Genre: Folk / folk-rock singer-songwriter (Cider Saturday Music Series)\nPrice: Free\n~45 min from the Burlington area\nSource: stowecider.com/fulleventslist",
+   "driveMin": 45,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ryan+Leddick&dates=20261226T210000Z%2F20261227T000000Z&location=17+Town+Farm+Lane%2C+Stowe%2C+VT+05672"
   },
   {
    "id": "e2a33f3e01ac",
@@ -2600,6 +2621,27 @@
    "driveMin": 40,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dobbs%27+Dead&dates=20270421T220000Z%2F20270422T010000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
+  },
+  {
+   "id": "cbc46ac6ee84",
+   "title": "BTV Clean Up Crew",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Church Street Marketplace",
+   "address": "Church Street Marketplace (top of Church St), Burlington, VT 05401",
+   "start": "2027-04-22T07:30:00-04:00",
+   "end": "2027-04-22T08:30:00-04:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver",
+   "price": "Free",
+   "url": "",
+   "source": "Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "star": false,
+   "notes": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver\nPrice: Free\n~25-30 min from the Burlington area\nWeekly Thursday 7:30 AM, standing recurring hold\nSource: Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "driveMin": 30,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTV+Clean+Up+Crew&dates=20270422T113000Z%2F20270422T123000Z&location=Church+Street+Marketplace+%28top+of+Church+St%29%2C+Burlington%2C+VT+05401"
   }
  ]
 }
