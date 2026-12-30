@@ -2,7 +2,7 @@
  "meta": {
   "title": "Reels, Riffs & Ridgelines",
   "subtitle": "Movies, live music and the outdoors around northern Vermont",
-  "generated": "2026-12-30T01:49:36+00:00",
+  "generated": "2026-12-30T19:55:18+00:00",
   "timezone": "America/New_York",
   "origin": "Burlington area, VT",
   "facets": [
@@ -29,7 +29,7 @@
   "counts": {
    "riffs": 69,
    "reels": 15,
-   "ridgelines": 40
+   "ridgelines": 41
   },
   "notes": [
    "Movie showtimes cover the Majestic 10's Tuesday discount night and are refreshed every Monday.",
@@ -39,27 +39,6 @@
   ]
  },
  "events": [
-  {
-   "id": "15f81dd99b94",
-   "title": "Champ's Legendary Creemees Winter Pop-Up",
-   "category": "ridgelines",
-   "city": "Burlington",
-   "venue": "ECHO",
-   "address": "ECHO, Leahy Center for Lake Champlain, Burlington, VT 05401",
-   "start": "2026-12-28T11:00:00-05:00",
-   "end": "2027-01-03T18:00:00-05:00",
-   "allDay": false,
-   "timeConfirmed": true,
-   "genre": "Category: Seasonal food pop-up — daily creemee stand in ECHO's lobby through Jan 3, maple/vanilla/chocolate/mint plus non-dairy options; museum admission not required to stop in",
-   "price": "Not stated (no admission needed)",
-   "url": "",
-   "source": "Burlington Brief (Fri 12/25 issue), helloburlingtonvt.com",
-   "star": false,
-   "notes": "Category: Seasonal food pop-up — daily creemee stand in ECHO's lobby through Jan 3, maple/vanilla/chocolate/mint plus non-dairy options; museum admission not required to stop in\nPrice: Not stated (no admission needed)\n~25 min from the Burlington area\n⚠ daily hours estimated — exact window not listed\nSource: Burlington Brief (Fri 12/25 issue), helloburlingtonvt.com",
-   "driveMin": 25,
-   "bookAhead": false,
-   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Champ%27s+Legendary+Creemees+Winter+Pop-Up&dates=20261228T160000Z%2F20270103T230000Z&location=ECHO%2C+Leahy+Center+for+Lake+Champlain%2C+Burlington%2C+VT+05401"
-  },
   {
    "id": "bc2ca9816136",
    "title": "Dune: Part Three",
@@ -418,6 +397,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The+Balconiers&dates=20261230T210000Z%2F20261231T000000Z&location=Alchemist+Beer%2C+100+Cottage+Club+Road%2C+Stowe%2C+VT+05672"
   },
   {
+   "id": "4d9430a3f794",
+   "title": "Winter Lights",
+   "category": "ridgelines",
+   "city": "Shelburne",
+   "venue": "Shelburne Museum",
+   "address": "Shelburne Museum, 6000 Shelburne Rd, Shelburne, VT 05482",
+   "start": "2026-12-30T16:30:00-05:00",
+   "end": "2027-01-03T20:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Seasonal lights / family outdoors event — walk-through evenings 4:30-8:00pm (last entry 7:00pm)",
+   "price": "Walk-through $20 online advance / $25 walk-up (adults), $10/$12 (kids 3-17)",
+   "url": "",
+   "source": "shelburnemuseum.org/winter-lights",
+   "star": false,
+   "notes": "Category: Seasonal lights / family outdoors event — walk-through evenings 4:30-8:00pm (last entry 7:00pm). CHANGED 12/30: confirmed actual event hours are 4:30-8:00pm, not 1:00-8:00pm (that was the Museum Store's own hours on walk-through evenings). Also confirmed walk-through runs EVERY night Dec 30-Jan 3 this week (school-break schedule expands beyond the usual Thu-Sun pattern) — hold now starts Dec 30. Runs through Jan 3 walk-through, then drive-around only Jan 4-9.\nPrice: Walk-through $20 online advance / $25 walk-up (adults), $10/$12 (kids 3-17)\n~20 min from the Burlington area\nSource: shelburnemuseum.org/winter-lights",
+   "driveMin": 20,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Winter+Lights&dates=20261230T213000Z%2F20270104T010000Z&location=Shelburne+Museum%2C+6000+Shelburne+Rd%2C+Shelburne%2C+VT+05482"
+  },
+  {
    "id": "9df13668e02a",
    "title": "Apres Kings",
    "category": "riffs",
@@ -565,27 +565,6 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Highlight&dates=20261231T161500Z%2F20270101T045900Z&location=Downtown+Burlington%2C+VT"
   },
   {
-   "id": "b6e3572302a5",
-   "title": "Winter Lights",
-   "category": "ridgelines",
-   "city": "Shelburne",
-   "venue": "Shelburne Museum",
-   "address": "Shelburne Museum, 6000 Shelburne Rd, Shelburne, VT 05482",
-   "start": "2026-12-31T13:00:00-05:00",
-   "end": "2027-01-03T20:00:00-05:00",
-   "allDay": false,
-   "timeConfirmed": true,
-   "genre": "Category: Seasonal lights / family outdoors event — walk-through evenings Thu-Sun, 1:00-8:00pm; Jan 3 also pairs with a \"Winter Lights + Afternoon Family Movie\" special",
-   "price": "Walk-through $20 online advance / $25 walk-up (adults), $10/$12 (kids 3-17)",
-   "url": "",
-   "source": "shelburnemuseum.org/winter-lights",
-   "star": false,
-   "notes": "Category: Seasonal lights / family outdoors event — walk-through evenings Thu-Sun, 1:00-8:00pm; Jan 3 also pairs with a \"Winter Lights + Afternoon Family Movie\" special. Runs through Jan 3 walk-through, then drive-around only Jan 4-9.\nPrice: Walk-through $20 online advance / $25 walk-up (adults), $10/$12 (kids 3-17)\n~20 min from the Burlington area\nSource: shelburnemuseum.org/winter-lights",
-   "driveMin": 20,
-   "bookAhead": false,
-   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Winter+Lights&dates=20261231T180000Z%2F20270104T010000Z&location=Shelburne+Museum%2C+6000+Shelburne+Rd%2C+Shelburne%2C+VT+05482"
-  },
-  {
    "id": "34467adcc7ff",
    "title": "RunVermont NYE Run/Walk to Highlight",
    "category": "ridgelines",
@@ -691,6 +670,27 @@
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Start+Making+Sense%3A+A+Tribute+to+Talking+Heads&dates=20270101T010000Z%2F20270101T040000Z&location=Higher+Ground%2C+1214+Williston+Rd%2C+South+Burlington%2C+VT+05403"
   },
   {
+   "id": "56642d62039e",
+   "title": "First Day Hikes (Vermont State Parks, statewide)",
+   "category": "ridgelines",
+   "city": "",
+   "venue": "⚠ local site/time not confirmed",
+   "address": "Vermont State Parks (statewide) — check vtstateparks.com for nearest trailhead",
+   "start": "2027-01-01T10:00:00-05:00",
+   "end": "2027-01-01T12:00:00-05:00",
+   "allDay": false,
+   "timeConfirmed": false,
+   "genre": "Category: Hiking/trail feature — Vermont State Parks' annual free guided New Year's Day hikes; all VT state parks also offer free entry on 1/1",
+   "price": "Free (free park entry statewide that day too)",
+   "url": "",
+   "source": "WebSearch (mynbc5/WPTZ \"Vermont brings back first day hikes for 2027\"), colchestersun.com (2026 precedent)",
+   "star": false,
+   "notes": "Category: Hiking/trail feature — Vermont State Parks' annual free guided New Year's Day hikes; all VT state parks also offer free entry on 1/1.\n⚠ TIME NOT CONFIRMED — 10am assumed from last year's pattern. ⚠ LOCATION NOT CONFIRMED for 2027 — vtstateparks.com remains blocked to fetch; confirmed participating parks for 2027 per news coverage (mynbc5/WPTZ) include Big Deer, Owl's Head Mountain, Bomoseen, Brighton, Button, and the Preston Pond Loop, but none of those are near the Burlington area. Last year's (2026) nearest-to-the Burlington area option was Niquette Bay State Park, Colchester (~25 min), 10am at the trailhead kiosk, 274 Raymond Road — check vtstateparks.com or call 888-409-7579 to confirm this year's local hike before heading out.\nPrice: Free (free park entry statewide that day too)\n~25+ min from the Burlington area depending on site\nSource: WebSearch (mynbc5/WPTZ \"Vermont brings back first day hikes for 2027\"), colchestersun.com (2026 precedent)",
+   "driveMin": 25,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=First+Day+Hikes+%28Vermont+State+Parks%2C+statewide%29&dates=20270101T150000Z%2F20270101T170000Z&location=Vermont+State+Parks+%28statewide%29+%E2%80%94+check+vtstateparks.com+for+nearest+trailhead"
+  },
+  {
    "id": "8c133a3e94b6",
    "title": "Mystic Dead: Through the Ages – The '60s & '70s",
    "category": "riffs",
@@ -755,7 +755,7 @@
   },
   {
    "id": "a48e708fe3f5",
-   "title": "Wilco with Danny & The Parts",
+   "title": "Wilco with Hand Shake Drugs",
    "category": "riffs",
    "city": "Shelburne",
    "venue": "Shelburne Vineyard",
@@ -764,15 +764,15 @@
    "end": "2027-01-02T21:00:00-05:00",
    "allDay": false,
    "timeConfirmed": true,
-   "genre": "Americana/alt-country/indie rock — Danny & The Parts (Burlington natives) playing a Wilco-inspired set",
+   "genre": "Americana/alt-country/indie rock — Hand Shake Drugs playing a Wilco-inspired set",
    "price": "not stated",
    "url": "",
    "source": "shelburnevineyard.com/events-list",
    "star": false,
-   "notes": "Genre: Americana/alt-country/indie rock — Danny & The Parts (Burlington natives) playing a Wilco-inspired set\nPrice: not stated\n~15-20 min from the Burlington area\nSource: shelburnevineyard.com/events-list",
+   "notes": "Genre: Americana/alt-country/indie rock — Hand Shake Drugs playing a Wilco-inspired set\nPrice: not stated\n~15-20 min from the Burlington area\nCHANGED 12/30: act name corrected from \"Danny & The Parts\" to \"Hand Shake Drugs\" per shelburnevineyard.com/events-list — same date/time/venue.\nSource: shelburnevineyard.com/events-list",
    "driveMin": 20,
    "bookAhead": false,
-   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wilco+with+Danny+%26+The+Parts&dates=20270102T230000Z%2F20270103T020000Z&location=Shelburne+Vineyard%2C+6308+Shelburne+Road%2C+Shelburne%2C+VT+05482"
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wilco+with+Hand+Shake+Drugs&dates=20270102T230000Z%2F20270103T020000Z&location=Shelburne+Vineyard%2C+6308+Shelburne+Road%2C+Shelburne%2C+VT+05482"
   },
   {
    "id": "d7ed6816c066",
@@ -2642,6 +2642,27 @@
    "driveMin": 40,
    "bookAhead": false,
    "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Dobbs%27+Dead&dates=20270428T220000Z%2F20270429T010000Z&location=ZenBarn%2C+179+Guptil+Rd%2C+Waterbury+Center%2C+VT+05677"
+  },
+  {
+   "id": "e689dc3c03e8",
+   "title": "BTV Clean Up Crew",
+   "category": "ridgelines",
+   "city": "Burlington",
+   "venue": "Church Street Marketplace",
+   "address": "Church Street Marketplace (top of Church St), Burlington, VT 05401",
+   "start": "2027-04-29T07:30:00-04:00",
+   "end": "2027-04-29T08:30:00-04:00",
+   "allDay": false,
+   "timeConfirmed": true,
+   "genre": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver",
+   "price": "Free",
+   "url": "",
+   "source": "Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "star": false,
+   "notes": "Category: Community/park cleanup day — casual volunteer litter pickup; first-timers sign a waiver\nPrice: Free\n~25-30 min from the Burlington area\nWeekly Thursday 7:30 AM, standing recurring hold\nSource: Seven Days feature, WCAX \"Stuck in Vermont\", Burlington Brief",
+   "driveMin": 30,
+   "bookAhead": false,
+   "calendarLink": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=BTV+Clean+Up+Crew&dates=20270429T113000Z%2F20270429T123000Z&location=Church+Street+Marketplace+%28top+of+Church+St%29%2C+Burlington%2C+VT+05401"
   }
  ]
 }
